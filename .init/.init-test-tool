@@ -1,0 +1,4 @@
+{
+    "command": "npm run test",
+    "working_directory": "/home/kavia/workspace/code-generation/figma-collaboration-hub-3700-3717/figma_session_frontend"
+}
